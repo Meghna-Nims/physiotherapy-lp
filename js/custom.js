@@ -121,3 +121,28 @@ document.addEventListener('DOMContentLoaded',function(){
   document.addEventListener('visibilitychange', function(){ if(!document.hidden) ensureStartVisible(); });
   row.addEventListener('touchstart', function(){ /* no-op to ensure touch triggers */ }, {passive:true});
 });
+document.addEventListener("DOMContentLoaded", () => {
+  const applyBtn = document.getElementById("applyNowBtn");
+  const firstSection = document.querySelector(".hero-landing");
+  const formPanel = document.querySelector(".right-form");
+
+  function toggleButton() {
+    const sectionBottom = firstSection.offsetTop + firstSection.offsetHeight;
+    const scrollPos = window.scrollY + window.innerHeight;
+
+    if (window.scrollY < sectionBottom - 120) {
+      applyBtn.classList.remove("show");
+    } else {
+      applyBtn.classList.add("show");
+    }
+  }
+
+  window.addEventListener("scroll", toggleButton);
+  toggleButton();
+
+  applyBtn.addEventListener("click", () => {
+    if (formPanel) {
+      formPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+});

@@ -934,7 +934,30 @@ footer .row .col-md-4 .text-right {
   margin-top: 15px;
 }
 /*-----footer end----*/
+.apply-now-fixed{
+  position: fixed;
+  right: 18px;
+  bottom: 50px;
+  background: #cf2027;
+  color: #fff;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 30px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.22);
+  cursor: pointer;
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.25s ease;
+}
 
+.apply-now-fixed.show{
+  opacity: 1;
+  visibility: visible !important;
+}
+
+/*----- Responsive css start----*/
 
 @media(max-width:1199px){
   header { padding:16px 0; }
