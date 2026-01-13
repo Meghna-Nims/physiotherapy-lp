@@ -137,8 +137,8 @@ header.fixed-header .contact-info {
     min-height: 520px;
     display: flex;
     align-items: center;
-    padding: 40px 0;
-    height: 90vh;
+    padding: 90px 0;
+    height: 100vh;
   }
 
   .hero-left{
@@ -175,13 +175,12 @@ header.fixed-header .contact-info {
   }
 
   .right-form{
-    width: 350px;
+    width: 100%;
     border-radius: 6px;
-    background: var(--brand);
     color: #fff;
     padding: 10px;
-    height: 60vh;
-    margin-left: 10rem;
+    height: 100%;
+    margin-left: 8rem;
   }
 
 /*--- hero section end---*/
@@ -589,8 +588,8 @@ header.fixed-header .contact-info {
   opacity: 1;
   z-index: 3;
   position: relative;
-  margin-left: 20px;
-  margin-right: 50px;
+  margin-left: 50px;
+  margin-right: 5%;
 }
 
 .card-body {
@@ -619,11 +618,13 @@ header.fixed-header .contact-info {
   font-size: 16px !important;
   line-height: 1.05 !important;
   letter-spacing: 1.2px !important;
+  color: #fff;
 }
 
 .student-name .surname {
   font-size: 15px !important;
   opacity: 0.9 !important;
+  
 }
 
 .lpa {
@@ -972,7 +973,6 @@ footer .row .col-md-4 .text-right {
 .hero-landing{height: 65vh;}
   .right-form{
     margin-left:4rem;
-    height:35vh;
   }
 
   .placements-slider .owl-item {
@@ -1031,7 +1031,7 @@ margin-right: 80px !important;
     padding:50px 0 60px;
   }
   .hero-left{
-    max-width:55%;
+    max-width:55% !important;
     padding:0 20px;
     text-align:left;
   }
@@ -1040,7 +1040,6 @@ margin-right: 80px !important;
   .right-form{
     margin-left:0;
     width:320px;
-    height:auto;
     margin-top: 5px;
   }
   .hero-landing .col-md-4{
@@ -1126,11 +1125,10 @@ min-width: 140px;;
   .right-form{
     width:100%;
     max-width:360px;
-    height:auto;
     margin-top: 10px;
   }
   .hero-left{
-    max-width:52%;}
+    max-width:52% !important;}
       .hero-landing .col-md-4 {
     width: 350px;  
     }
@@ -1190,9 +1188,9 @@ width: 95%;top: 38%;}
   .brand-logo { font-size:18px; }
 
 .hero-landing{position:relative;padding:28px 12px 40px;height:auto;min-height:320px}
-  .hero-left{max-width:100%;
+  .hero-left{max-width:100% !important;
     background-color: #ffffff99;
-    text-align:left;padding:24px; margin-top: 65px;
+    text-align:left;padding:24px; margin-top: 65px !important;
 border-radius: 15px}
   .hero-title{font-size:20px;line-height:1.18}
   .hero-features li{font-size:14px}
