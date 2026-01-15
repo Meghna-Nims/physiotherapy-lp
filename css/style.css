@@ -377,7 +377,7 @@ header.fixed-header .contact-info {
 
   .solid-graphic{width:220px;height:360px;border-radius:18px;overflow:hidden;box-shadow:0 14px 36px rgba(0,0,0,.08)}
   .solid-inner{background-image: url('../images/grp-img.webp');background-position: center; background-size: cover; height:100%;padding:28px;color:#fff;display:flex;flex-direction:column;}
-  .graphic-title{font-size:28px;font-weight:700;margin-bottom:10px}
+  .graphic-title{font-size:26px;font-weight:700;margin-bottom:10px}
   .decor-line{width:90%;height:64px;margin-top:10px;opacity:0.95}
 
  
