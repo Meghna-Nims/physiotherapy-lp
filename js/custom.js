@@ -159,3 +159,59 @@ $(".lifeatnims-slider").owlCarousel({
     dots: false,
     nav: false,
 });
+
+
+
+  // placements
+  $('.placements-owl').owlCarousel({
+    loop: true,
+    margin: 40,
+    center: true,
+    nav: true,
+    dots: false,
+    
+    autoplay: true,
+    autoplayTimeout: 3500,
+    autoplayHoverPause: true,
+    smartSpeed: 2000,
+
+    navText: [
+      "<span class='owl-prev'>‹</span>",
+      "<span class='owl-next'>›</span>"
+    ],
+
+    responsive: {
+      0: {
+        items: 1,
+        center: false
+      },
+      768: {
+        items: 2,
+        center: false
+      },
+      1024: {
+        items: 3,
+        center: true
+      }
+    }
+  });
+
+  // HONOURS LOGO SLIDER 
+  $('.honours-logos-owl').owlCarousel({
+    loop: true,
+    margin: 30,
+    autoplay: true,
+    autoplayTimeout: 2000,
+    autoplayHoverPause: false,
+    nav: false,
+    dots: false,
+    responsive: {
+      0: { items: 2, },
+      576: { items: 3 },
+      768: { items: 4 },
+      992: { items: 8, loop: false, autoplay: false,}
+    }
+  });
+
+
+  
