@@ -278,8 +278,8 @@ header.fixed-header .contact-info {
   .col-col{display:flex;flex-direction:column;gap:20px}
 
   .card.tall{
-    width:220px;
-    height:360px;
+    width:100%;
+    height:320px;
     border-radius:18px;
     background-size:cover;
     background-position:center;
@@ -289,6 +289,24 @@ header.fixed-header .contact-info {
   }
 
   .card.tall::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+  }
+
+.solo-card.tall{
+    width:100%;
+    height:360px;
+    border-radius:18px;
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    box-shadow:0 14px 36px rgba(0,0,0,.08);
+    overflow:hidden;
+  }
+
+  .solo-card.tall::before{
     content:"";
     position:absolute;
     inset:0;
@@ -310,17 +328,17 @@ header.fixed-header .contact-info {
   .card-overlay.left{text-align:left}
   .card-overlay.right{left:auto;right:18px}
 
-  .overlay-title{font-size:20px;font-weight:600;line-height:1.2;text-shadow:0 10px 24px rgba(0,0,0,0.6)}
+  .overlay-title{font-size:26px;font-weight:600;line-height:1.2;text-shadow:0 10px 24px rgba(0,0,0,0.6)}
   .overlay-sub{font-size:13px;margin-top:8px;opacity:0.95;line-height:1.45;color:rgba(255,255,255,0.92)}
 
-  .case-small{width:220px;border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 16px 36px rgba(0,0,0,.08)}
+  .case-small{width:100%;border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 16px 36px rgba(0,0,0,.08)}
   .case-small img{width:100%;height:125px;object-fit:cover;display:block}
   .case-meta{padding:12px;font-size:13px;color:#0b2130}
   .case-meta strong{display:block;margin-bottom:5px}
 
   .center-wrap{display:flex;align-items:center;justify-content:center}
   .center-card{
-    width: 190px;
+    width:90%;
     height: 250px;
     font-size: 22px;
     padding:20px;
@@ -341,7 +359,7 @@ header.fixed-header .contact-info {
 
 .overlay-card img {
   width: 100%;
-  height: 140px;
+  height: 180px;
   object-fit: cover;
   display: block;
 }
@@ -389,9 +407,7 @@ header.fixed-header .contact-info {
 
 /*--- programs section start---*/
 .prog-section{
-    max-width: 1320px;
     margin: 40px auto;
-    padding: 0 18px;
   }
 
   .prog-hero{
@@ -401,7 +417,7 @@ header.fixed-header .contact-info {
     background-image: url('../images/Musculoskeletal.webp');
     background-size: cover;
     background-position: center;
-    padding: 48px 30px 140px 30px;
+    padding: 140px 30px;
     box-shadow: 0 6px 28px rgba(0,0,0,0.12);
   }
 
@@ -2289,4 +2305,13 @@ padding-top: 400px;
     .scholarship .mt-5{
       margin-top: 10px !important;
     }
+  }
+
+
+    .clinic-section .grid-row{
+    gap:20px;
+  }
+  .clinic-section .col-col{
+    width:100%;
+    max-width:20%;
   }
